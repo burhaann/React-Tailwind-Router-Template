@@ -47,3 +47,9 @@ https://reactrouter.com/start/data/installation
 	ReactDOM.createRoot(root).render(
  	 <RouterProvider router={router} />,
 	);
+6. For router to work in vercel put this in vercel.json
+{
+   "rewrites":  [
+       {"source": "/(.*)", "destination": "/"}
+    ]
+}
